@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/LOQ/OneDrive/Desktop/ML Project/mlruns/908546889132662305/ee6b8fd1aeb84b9f97c8cbe677de5cd5/artifacts
+end_time: 1779951509934
+entry_point_name: ''
+experiment_id: '908546889132662305'
+lifecycle_stage: active
+run_id: ee6b8fd1aeb84b9f97c8cbe677de5cd5
+run_name: XGBoost
+run_uuid: ee6b8fd1aeb84b9f97c8cbe677de5cd5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779951493546
+status: 3
+tags: []
+user_id: LOQ
